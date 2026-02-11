@@ -1,0 +1,10 @@
+streamlit==1.31.0
+opencv-python-headless==4.9.0.80
+scikit-image==0.22.0
+pandas==2.2.0
+matplotlib==3.8.2
+seaborn==0.13.2
+openpyxl==3.1.2
+xlsxwriter==3.1.9
+Pillow==10.2.0
+numpy==1.26.3
